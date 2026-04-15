@@ -13,8 +13,8 @@ const portfolioData = {
   // 🧑 PERSONAL INFO
   // ----------------------------------------------------------
   name: "Mayank and Hrushikesh",
-  firstName: "Chinmay",   // Used in the hero greeting
-  lastName: "Ingle",      // Displayed large in the hero section
+  firstName: "Mayank",   // Used in the hero greeting
+  lastName: "Bhat",      // Displayed large in the hero section
   tagline: "Engineering Student & Aspiring Developer",
   resumeLink: "#",        // Link to your resume (Google Drive, etc.)
 
